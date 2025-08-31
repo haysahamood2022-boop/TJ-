@@ -1,0 +1,2 @@
+# TJ-
+lerneg the hakire 
